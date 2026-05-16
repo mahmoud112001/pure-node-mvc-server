@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Mahmoud Awad</title>
+  <link rel="stylesheet" href="/public/style.css" />
+</head>
+<body>
+
+  <!-- Navigation — same partial pattern, different active class -->
+  <nav class="nav">
+    <a class="nav__logo" href="/">Mahmoud Awad</a>
+    <ul class="nav__links">
+      <li><a class="nav__link {{activeHome}}"    href="/">Home</a></li>
+      <li><a class="nav__link {{activeContact}}" href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="contact-section">
+
+      <h1 class="section-headline">Let's talk.</h1>
+      <p class="section-sub">
+        Currently available for selected freelance opportunities and
+        collaborations. Reach out to discuss your next project or just
+        to say hello.
+      </p>
+
+      <form class="form" action="/contact" method="POST">
+
+        <div class="form__field">
+          <label class="form__label" for="name">Name</label>
+          <input
+            class="form__input"
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <div class="form__field">
+          <label class="form__label" for="phone">Phone</label>
+          <input
+            class="form__input"
+            id="phone"
+            name="phone"
+            type="tel"
+            placeholder="+20 100 000 0000"
+            required
+          />
+        </div>
+
+        <div class="form__field">
+          <label class="form__label" for="email">Email Address</label>
+          <input
+            class="form__input"
+            id="email"
+            name="email"
+            type="email"
+            placeholder="email@example.com"
+            required
+          />
+        </div>
+
+        <div class="form__field">
+          <label class="form__label" for="message">Message</label>
+          <textarea
+            class="form__textarea"
+            id="message"
+            name="message"
+            placeholder="Tell me about your project..."
+            required
+          ></textarea>
+        </div>
+
+        <button class="btn" type="submit">
+          Send Message &rarr;
+        </button>
+
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>
